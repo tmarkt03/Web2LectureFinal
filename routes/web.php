@@ -25,6 +25,9 @@ Route::get('articles/edit/{article}', [ArticleController::class,'edit']);
 Route::post('articles/update/{article}', [ArticleController::class,'update']);
 Route::get('articles/delete/{article}', [ArticleController::class,'delete']);
 
+use App\Http\Controllers\NotebookController;
+
+Route::get('/notebooks', [NotebookController::class, 'index']);
 
 Route::get('exercise1', function () { return view('view1'); });
 Route::get('introduction', function () { return view('introduction'); });

@@ -1,8 +1,6 @@
-@extends("mainpage")
-@section("content")
+<x-mainpage>
         <br/><br/>
         <a href="articles/create"> Add New </a>
-        <br/><br/>
         <table>
             <tr>
                 <th> Id </th>
@@ -23,7 +21,7 @@
                 </tr>
             @endforeach
         </table>
-@stop
+</x-mainpage>
 
 
 

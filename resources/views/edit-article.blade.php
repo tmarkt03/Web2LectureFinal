@@ -1,6 +1,6 @@
-@extends("mainpage")
-@section("content")
-    <a href="/articles"> Back to Articles </a>
+<x-mainpage>
+<br/><br/>
+<a href="/articles"> Back to Articles </a>
     <form action="/articles/update/{{$article->id}}" method="POST">
         @csrf
         <h4> Update Article </h4>
@@ -12,4 +12,4 @@
         <br/><br/>
         <button type="submit"> Update </button>
     </form>
-@stop
+</x-mainpage>
