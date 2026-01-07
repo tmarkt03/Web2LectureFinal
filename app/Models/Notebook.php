@@ -6,6 +6,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Notebook extends Model
 {
+    public $timestamps = false;
+
     protected $table = 'notebook';
 
     protected $fillable = [

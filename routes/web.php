@@ -26,8 +26,17 @@ Route::post('articles/update/{article}', [ArticleController::class,'update']);
 Route::get('articles/delete/{article}', [ArticleController::class,'delete']);
 
 use App\Http\Controllers\NotebookController;
+use App\Http\Controllers\Crud;
 
-Route::get('/notebooks', [NotebookController::class, 'index']);
+Route::get('notebooks', [NotebookController::class, 'index']);
+Route::get('notebooks/chart', [NotebookController::class, 'chart']);
+Route::get('crud', [Crud::class, 'index']);
+Route::get('crud/create', [Crud::class,'create']);
+Route::post('crud/store', [Crud::class,'store']);
+Route::get('crud/show/{article}', [Crud::class,'show']);
+Route::get('crud/edit/{article}', [Crud::class,'edit']);
+Route::post('crud/update/{article}', [Crud::class,'update']);
+Route::get('crud/delete/{article}', [Crud::class,'delete']);
 
 Route::get('exercise1', function () { return view('view1'); });
 Route::get('introduction', function () { return view('introduction'); });

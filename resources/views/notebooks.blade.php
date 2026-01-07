@@ -1,7 +1,7 @@
 <x-mainpage>
 <body>
     <h1>Notebook List</h1>
-
+    <a href="/crud">Go to CRUD</a>
     <table border="1" cellpadding="5">
         <tr>
             <th>Manufacturer</th>
