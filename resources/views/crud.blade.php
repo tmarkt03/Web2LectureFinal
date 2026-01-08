@@ -1,6 +1,6 @@
 <x-mainpage>
         <br/><br/>
-        <a href="crud/create"> Add New </a>
+        <a href="/notebooks/crud/create"> Add New </a>
         <br/><br/>
         <table>
             <tr>
@@ -23,9 +23,9 @@
                     <td> {{$notebook->opsystemid}} </td>
                     <td> {{$notebook->pieces}} </td>
                     <td>
-                        <a href="crud/show/{{$notebook->id}}">View</a>
-                        <a href="crud/edit/{{$notebook->id}}">Edit</a>
-                        <a href="crud/delete/{{$notebook->id}}">Delete</a>
+                        <a href="/notebooks/crud/show/{{$notebook->id}}">View</a>
+                        <a href="/notebooks/crud/edit/{{$notebook->id}}">Edit</a>
+                        <a href="/notebooks/crud/delete/{{$notebook->id}}">Delete</a>
                     </td>
                 </tr>
             @endforeach

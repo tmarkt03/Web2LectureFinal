@@ -10,7 +10,7 @@ class Crud extends Controller
     public function index()
     {
         $notebooks = Notebook::all();
-        return view("crud", compact('notebook'));
+        return view("crud", compact('notebooks'));
     }
 
     public function create()
@@ -38,12 +38,12 @@ class Crud extends Controller
     {
 
         $notebook = $notebook->update($request->all());
-        return redirect('notebooks');
+        return redirect('notebooks/crud');
     }
 
     public function delete(Notebook $notebook)
     {
         $notebook = $notebook->delete();
-        return redirect('notebooks');
+        return redirect('notebooks/crud');
     }
 }
